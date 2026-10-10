@@ -47,6 +47,7 @@ Android systems tinkerer in Rio de Janeiro, Brazil. I work on root and boot tool
 - [claude-sync](https://github.com/opassoca/claude-sync) and [claude-chat-tools](https://github.com/opassoca/claude-chat-tools): claude.ai backup sync and helpers for the exports.
 - [bluemail-cleaner](https://github.com/opassoca/bluemail-cleaner): Gmail IMAP audit and cleanup scripts.
 - [baileys-pairing-bot](https://github.com/opassoca/baileys-pairing-bot): minimal WhatsApp bot with pairing-code login.
+- [TorrentFlix](https://github.com/opassoca/TorrentFlix): Node.js torrent streaming web app with Gemini-powered search and recommendations.
 - [apex-bootloop-guard](https://github.com/opassoca/apex-bootloop-guard): boot-health module for APEX-related bootloops on One UI.
 
 ## Forks with changes
