@@ -1,62 +1,62 @@
-# 👋 Hello, I'm Paçoca (@opassoca)!
+# Hello, I'm Paçoca (@opassoca)!
 
-> **"I might not be the most experienced programmer in terms of writing raw syntax, but I am highly experienced in talking to AIs and making them build exactly what I want. You've arrived at the right place."** 🚀
+> **"I might not be the most experienced programmer in terms of writing raw syntax, but I am highly experienced in talking to AIs and making them build exactly what I want. You've arrived at the right place."** 
 
 Welcome to my profile! I am an AI-driven developer and custom Android optimization enthusiast. I build high-fidelity API bridges, low-level Android modules, and automation tools by pair-programming with the best models in the world.
 
-### 🧠 AI Engine & Models I run under Antigravity:
-*   ⚡ **Gemini 3.5 Flash** (High-speed reasoning & extreme context)
-*   🔮 **Claude Sonnet 5** (Surgical coding & software design)
-*   🐳 **DeepSeek V4 Pro** (Ultra cost-efficient open intelligence)
-*   🦅 **Nous Research Hermes** (Powerful agentic fine-tunes & Hermes Agent framework)
+### AI Engine & Models I run under Antigravity:
+* **Gemini 3.5 Flash** (High-speed reasoning & extreme context)
+* **Claude Sonnet 5** (Surgical coding & software design)
+* **DeepSeek V4 Pro** (Ultra cost-efficient open intelligence)
+* **Nous Research Hermes** (Powerful agentic fine-tunes & Hermes Agent framework)
 
 ---
 
-## 📂 Project Portfolio
+## Project Portfolio
 
 My repositories are organized into specific functional folders:
 
-### ⚙️ KSU Modules
+### KSU Modules
 *Low-level system tweaks, performance enhancements, and bootloop protection utilities.*
 
-*   📁 **[ksu-disable-zram-boot](https://github.com/opassoca/ksu-disable-zram-boot)** — Disables ZRAM swap (`zram0`) early in the boot sequence with an autonomous watchdog to protect against bootloops.
-*   📁 **[apex-bootloop-guard](https://github.com/opassoca/apex-bootloop-guard)** — Mitigation and recovery module for bootloops caused by corrupted APEX files on OneUI ROMs.
+* **[ksu-disable-zram-boot](https://github.com/opassoca/ksu-disable-zram-boot)** — Disables ZRAM swap (`zram0`) early in the boot sequence with an autonomous watchdog to protect against bootloops.
+* **[apex-bootloop-guard](https://github.com/opassoca/apex-bootloop-guard)** — Mitigation and recovery module for bootloops caused by corrupted APEX files on OneUI ROMs.
 
 ---
 
-### 🛰️ AI API Proxies & Gateways
+### AI API Proxies & Gateways
 *Unified servers, API translation layers, and protocol bridges for developer LLM workflows.*
 
-*   📁 **[free-antigravity](https://github.com/opassoca/free-antigravity)** — High-performance unified AI proxy with a zero-gravity HTML physics dashboard, compatible with both *Antigravity CLI (agy)* and *Claude Code*.
+* **[free-antigravity](https://github.com/opassoca/antigravity-provider-proxy)** — High-performance unified AI proxy with a zero-gravity HTML physics dashboard, compatible with both *Antigravity CLI (agy)* and *Claude Code*.
 
 ---
 
-### 🔄 AI Orchestrators & Managers
+### AI Orchestrators & Managers
 *Master core configurations and architecture blueprints for terminal-based Google AI.*
 
-*   📁 **[antigravity](https://github.com/opassoca/antigravity)** (SYNC Core) — Unified AI architecture configurations and core specifications for the Antigravity ecosystem.
+* **[antigravity](https://github.com/opassoca/agy-termux-toolkit)** (SYNC Core) — Unified AI architecture configurations and core specifications for the Antigravity ecosystem.
 
 ---
 
-### 🎬 Movie & Media Streaming
+### Movie & Media Streaming
 *Applications and platforms designed for streaming and media library indexing.*
 
-*   📁 **[TorrentFlix](https://github.com/opassoca/TorrentFlix)** — Media library stream recommender and player powered by Google AI Studio and Gemini API.
+* **[TorrentFlix](https://github.com/opassoca/TorrentFlix)** — Media library stream recommender and player powered by Google AI Studio and Gemini API.
 
 ---
 
-### 📶 Network Security & Automation
+### Network Security & Automation
 *Automations, forks, and shells for wireless network security testing and WPS auditing.*
 
-*   📁 **[oneshot-auto](https://github.com/opassoca/oneshot-auto)** — Fork of OneShot WPS auditor with automated connection triggers after successful key retrieval.
+* **[oneshot-auto](https://github.com/opassoca/oneshot-auto)** — Fork of OneShot WPS auditor with automated connection triggers after successful key retrieval.
 
 ---
 
-## 🛠️ Technology Stack
-*   **Android Modding:** Shell Scripting (`sh`, `bash`), KernelSU, Magisk Modules, System Properties, Block Devices.
-*   **AI Backend:** FastAPI, Python, gRPC/Connect RPC, OpenAI & Anthropic Protocol Translators.
-*   **Frontend:** Vanilla CSS, JavaScript, HTML5, Matter.js Physics Engine.
+## Technology Stack
+* **Android Modding:** Shell Scripting (`sh`, `bash`), KernelSU, Magisk Modules, System Properties, Block Devices.
+* **AI Backend:** FastAPI, Python, gRPC/Connect RPC, OpenAI & Anthropic Protocol Translators.
+* **Frontend:** Vanilla CSS, JavaScript, HTML5, Matter.js Physics Engine.
 
 ---
 
-📫 Want to reach out? Contact me on Telegram or Discord at **@opassoca**.
+ Want to reach out? Contact me on Telegram or Discord at **@opassoca**.
