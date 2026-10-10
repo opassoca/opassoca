@@ -40,6 +40,9 @@ Android systems tinkerer in Rio de Janeiro, Brazil. I work on root and boot tool
 - [mixcapture-xposed](https://github.com/opassoca/mixcapture-xposed): LSPosed module that mixes one app audio output into another app microphone input.
 - [termux-fdtoverlay](https://github.com/opassoca/termux-fdtoverlay): dtc fdtoverlay with bundled libfdt, buildable on Termux.
 - [termux-wifi-panel](https://github.com/opassoca/termux-wifi-panel): ncurses panel to list and connect to saved Wi-Fi networks (root).
+- [termux-tailscale-heal](https://github.com/opassoca/termux-tailscale-heal): Recovery script for tailscaled on Termux, with optional Funnel re-assert.
+- [node-eventloop-watchdog](https://github.com/opassoca/node-eventloop-watchdog): Preload module that logs Node.js event-loop stalls and GC activity.
+- [android-termux-field-notes](https://github.com/opassoca/android-termux-field-notes): Tested troubleshooting notes for Termux on rooted Android.
 - [lmstudio-tailscale-forward](https://github.com/opassoca/lmstudio-tailscale-forward): TCP forwarder to an LM Studio server over Tailscale userspace SOCKS5.
 - [nim-key-rotation-proxy](https://github.com/opassoca/nim-key-rotation-proxy): NVIDIA NIM proxies that rotate API keys on rate limits.
 - [ps3-webman-tools](https://github.com/opassoca/ps3-webman-tools): background PKG download queue and read-only benchmark for webMAN MOD consoles.
