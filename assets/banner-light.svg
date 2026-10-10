@@ -1,0 +1,19 @@
+<svg width="900" height="240" viewBox="0 0 900 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PAÇOCA">
+<title>PAÇOCA</title>
+<style>
+.l{transform-box:fill-box;transform-origin:center;animation:flip 2.4s ease-in-out infinite}
+.o{transform-origin:450px 120px;animation:spin 22s linear infinite}
+@keyframes flip{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.08)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.l,.o{animation:none}}
+</style>
+<rect width="900" height="240" fill="#f6f6f8"/>
+<path id="orbit" d="M 450,120 m -100,0 a 100,100 0 1,1 200,0 a 100,100 0 1,1 -200,0" fill="none" stroke="none"/>
+<g class="o"><text font-family="Courier New, monospace" font-size="13" letter-spacing="4" fill="#9a9aa6"><textPath href="#orbit" startOffset="0%">OPASSOCA • ANDROID SYSTEMS • ROOT AND BOOT • REVERSE ENGINEERING • </textPath></text></g>
+<g transform="translate(315.0,140)"><g class="l" style="animation-delay:0.00s"><text text-anchor="middle" dominant-baseline="middle" font-family="Helvetica, Arial, sans-serif" font-size="59" font-weight="600" fill="#15151a">P</text></g></g>
+<g transform="translate(369.0,140)"><g class="l" style="animation-delay:0.12s"><text text-anchor="middle" dominant-baseline="middle" font-family="Helvetica, Arial, sans-serif" font-size="59" font-weight="600" fill="#15151a">A</text></g></g>
+<g transform="translate(423.0,140)"><g class="l" style="animation-delay:0.24s"><text text-anchor="middle" dominant-baseline="middle" font-family="Helvetica, Arial, sans-serif" font-size="59" font-weight="600" fill="#15151a">Ç</text></g></g>
+<g transform="translate(477.0,140)"><g class="l" style="animation-delay:0.36s"><text text-anchor="middle" dominant-baseline="middle" font-family="Helvetica, Arial, sans-serif" font-size="59" font-weight="600" fill="#15151a">O</text></g></g>
+<g transform="translate(531.0,140)"><g class="l" style="animation-delay:0.48s"><text text-anchor="middle" dominant-baseline="middle" font-family="Helvetica, Arial, sans-serif" font-size="59" font-weight="600" fill="#15151a">C</text></g></g>
+<g transform="translate(585.0,140)"><g class="l" style="animation-delay:0.60s"><text text-anchor="middle" dominant-baseline="middle" font-family="Helvetica, Arial, sans-serif" font-size="59" font-weight="600" fill="#15151a">A</text></g></g>
+</svg>
