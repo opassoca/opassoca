@@ -1,62 +1,58 @@
-# Hello, I'm Paçoca (@opassoca)!
+# Paçoca
 
-> **"I might not be the most experienced programmer in terms of writing raw syntax, but I am highly experienced in talking to AIs and making them build exactly what I want. You've arrived at the right place."** 
+Android systems tinkerer in Rio de Janeiro, Brazil. I work on root and boot tooling, KernelSU modules, reverse engineering and Termux-based infrastructure. Most of it is developed and tested on-device, on a rooted Galaxy S10e.
 
-Welcome to my profile! I am an AI-driven developer and custom Android optimization enthusiast. I build high-fidelity API bridges, low-level Android modules, and automation tools by pair-programming with the best models in the world.
+## Focus
 
-### AI Engine & Models I run under Antigravity:
-* **Gemini 3.5 Flash** (High-speed reasoning & extreme context)
-* **Claude Sonnet 5** (Surgical coding & software design)
-* **DeepSeek V4 Pro** (Ultra cost-efficient open intelligence)
-* **Nous Research Hermes** (Powerful agentic fine-tunes & Hermes Agent framework)
+- **Android boot and root:** KernelSU and Magisk modules, early-boot configuration, bootloop recovery.
+- **Reverse engineering:** jadx, apktool, Frida, Hermes bytecode, Xposed/LSPosed hooks.
+- **Kernel builds:** cross-compiling a vendor MediaTek (MT6771) kernel with LLVM, entirely from Termux.
+- **LLM developer tooling:** provider proxies, installers and an experimental WhatsApp CLI fork.
+- **Console tooling:** PS3 save/trophy and predictive-text dictionary utilities.
 
----
+## Selected projects
 
-## Project Portfolio
+**KernelSU modules**
 
-My repositories are organized into specific functional folders:
+- [ksu-disable-zram-boot](https://github.com/opassoca/ksu-disable-zram-boot): disables ZRAM swap early in boot so the device runs on physical RAM only.
+- [ksu-per-app-sound-routing](https://github.com/opassoca/ksu-per-app-sound-routing): re-applies One UI's native per-app sound routing on every boot.
+- [ksu-hosts-blocklist](https://github.com/opassoca/ksu-hosts-blocklist): systemless hosts blocklist that keeps API gateways and AI apps reachable.
 
-### KSU Modules
-*Low-level system tweaks, performance enhancements, and bootloop protection utilities.*
+**Android and Termux**
 
-* **[ksu-disable-zram-boot](https://github.com/opassoca/ksu-disable-zram-boot)** — Disables ZRAM swap (`zram0`) early in the boot sequence with an autonomous watchdog to protect against bootloops.
-* **[apex-bootloop-guard](https://github.com/opassoca/apex-bootloop-guard)** — Mitigation and recovery module for bootloops caused by corrupted APEX files on OneUI ROMs.
+- [gemini-android-client](https://github.com/opassoca/gemini-android-client): unofficial Kotlin/WebView client replicating the Gemini app UI, with native tools and API-key auth.
+- [termux-smart-cache](https://github.com/opassoca/termux-smart-cache): clears npm, Gradle and Cargo caches at shell startup and restores them when a build needs them.
 
----
+**LLM tooling**
 
-### AI API Proxies & Gateways
-*Unified servers, API translation layers, and protocol bridges for developer LLM workflows.*
+- [antigravity-provider-proxy](https://github.com/opassoca/antigravity-provider-proxy): local proxy that runs Antigravity CLI and Claude Code against alternative LLM providers.
+- [agy-termux-toolkit](https://github.com/opassoca/agy-termux-toolkit): installer and aliases that wire those CLIs to the proxy on Termux.
 
-* **[free-antigravity](https://github.com/opassoca/antigravity-provider-proxy)** — High-performance unified AI proxy with a zero-gravity HTML physics dashboard, compatible with both *Antigravity CLI (agy)* and *Claude Code*.
+**PS3**
 
----
+- [pfdtool-static-multiarch](https://github.com/opassoca/pfdtool-static-multiarch): static musl builds (aarch64, armhf, x86_64) of pfdtool/sfopatcher for save and trophy editing.
 
-### AI Orchestrators & Managers
-*Master core configurations and architecture blueprints for terminal-based Google AI.*
+## Forks with changes
 
-* **[antigravity](https://github.com/opassoca/agy-termux-toolkit)** (SYNC Core) — Unified AI architecture configurations and core specifications for the Antigravity ecosystem.
+- [wacli](https://github.com/opassoca/wacli): experimental fork of the Go WhatsApp CLI. Adds privacy, groups and communities, channels, business catalog, raw IQ commands and Baileys import.
+- [eZiTextTools](https://github.com/opassoca/eZiTextTools): PS3 port that extracts and merges Zi8 predictive-text dictionaries. Upstream PR: [quatric/eZiTextTools#1](https://github.com/quatric/eZiTextTools/pull/1).
+- [mtk-easy-su](https://github.com/opassoca/mtk-easy-su): rebuilds the bootless-root bootstrap for Magisk v25+. Upstream PR: [JunioJsv/mtk-easy-su#241](https://github.com/JunioJsv/mtk-easy-su/pull/241).
 
----
+## Upstream bug reports
 
-### Movie & Media Streaming
-*Applications and platforms designed for streaming and media library indexing.*
+- [Vector #915](https://github.com/JingMatrix/Vector/issues/915): manager SIGABRT on Samsung Knox, caused by a failed `seapp_contexts` lookup for the spoofed process name.
+- [openclaude #1892](https://github.com/Twigpine/openclaude/issues/1892), [#1896](https://github.com/Twigpine/openclaude/issues/1896), [#1924](https://github.com/Twigpine/openclaude/issues/1924), [#1925](https://github.com/Twigpine/openclaude/issues/1925), [#2126](https://github.com/Twigpine/openclaude/issues/2126): NVIDIA NIM provider problems (streamed reasoning, unsupported tool-stream parameter, usage and pricing, default model fallback, context window limit).
 
-* **[TorrentFlix](https://github.com/opassoca/TorrentFlix)** — Media library stream recommender and player powered by Google AI Studio and Gemini API.
+## In progress
 
----
+Custom KernelSU Next kernel for the Moto G8 Play (MT6771). The tree now builds a complete `zImage-dtb`; validating boot on the device is the open problem.
 
-### Network Security & Automation
-*Automations, forks, and shells for wireless network security testing and WPS auditing.*
+## Stack
 
-* **[oneshot-auto](https://github.com/opassoca/oneshot-auto)** — Fork of OneShot WPS auditor with automated connection triggers after successful key retrieval.
+Shell (sh/bash), Python, Kotlin, C and Kbuild. Termux, KernelSU Next, Zygisk Next, Vector, Frida, jadx, apktool, Gradle.
 
----
+I use LLM coding assistants (Claude Code, Gemini CLI, Antigravity CLI) in my workflow.
 
-## Technology Stack
-* **Android Modding:** Shell Scripting (`sh`, `bash`), KernelSU, Magisk Modules, System Properties, Block Devices.
-* **AI Backend:** FastAPI, Python, gRPC/Connect RPC, OpenAI & Anthropic Protocol Translators.
-* **Frontend:** Vanilla CSS, JavaScript, HTML5, Matter.js Physics Engine.
+## Contact
 
----
-
- Want to reach out? Contact me on Telegram or Discord at **@opassoca**.
+Telegram or Discord: **@opassoca**
