@@ -16,21 +16,38 @@ Android systems tinkerer in Rio de Janeiro, Brazil. I work on root and boot tool
 
 - [ksu-disable-zram-boot](https://github.com/opassoca/ksu-disable-zram-boot): disables ZRAM swap early in boot so the device runs on physical RAM only.
 - [ksu-per-app-sound-routing](https://github.com/opassoca/ksu-per-app-sound-routing): re-applies One UI's native per-app sound routing on every boot.
-- [ksu-hosts-blocklist](https://github.com/opassoca/ksu-hosts-blocklist): systemless hosts blocklist that keeps API gateways and AI apps reachable.
+- [ksu-hosts-blocklist](https://github.com/opassoca/ksu-hosts-blocklist): systemless hosts blocklist for junk-content and AI-related sites that keeps API gateways and AI apps reachable.
 
 **Android and Termux**
 
-- [gemini-android-client](https://github.com/opassoca/gemini-android-client): unofficial Kotlin/WebView client replicating the Gemini app UI, with native tools and API-key auth.
+- [gemini-android-client](https://github.com/opassoca/gemini-android-client): unofficial Kotlin/WebView Gemini client with your own API key and a native bridge for alarms, timers, calendar events and the camera.
 - [termux-smart-cache](https://github.com/opassoca/termux-smart-cache): clears npm, Gradle and Cargo caches at shell startup and restores them when a build needs them.
 
 **LLM tooling**
 
-- [antigravity-provider-proxy](https://github.com/opassoca/antigravity-provider-proxy): local proxy that runs Antigravity CLI and Claude Code against alternative LLM providers.
-- [agy-termux-toolkit](https://github.com/opassoca/agy-termux-toolkit): installer and aliases that wire those CLIs to the proxy on Termux.
+- [antigravity-provider-proxy](https://github.com/opassoca/antigravity-provider-proxy): local proxy that connects Antigravity CLI and Claude Code to alternative LLM providers (NVIDIA NIM, OpenRouter, DeepSeek, Mistral, Groq, Ollama).
+- [agy-termux-toolkit](https://github.com/opassoca/agy-termux-toolkit): documentation archive and design blueprints for the Antigravity CLI ecosystem on Termux.
 
 **PS3**
 
 - [pfdtool-static-multiarch](https://github.com/opassoca/pfdtool-static-multiarch): static musl builds (aarch64, armhf, x86_64) of pfdtool/sfopatcher for save and trophy editing.
+
+## More tools
+
+- [aistudio-chat-exporter](https://github.com/opassoca/aistudio-chat-exporter): userscript that exports Google AI Studio conversations to the Claude chat JSON format.
+- [bada-wave3-emulation](https://github.com/opassoca/bada-wave3-emulation): Unicorn-based ARM runner and reverse-engineering notes for Samsung Bada 2.0 (work in progress).
+- [emuhub](https://github.com/opassoca/emuhub): Gradle-free Android app shell for the Wave 3 emulation effort (ROM inspection only).
+- [mixcapture-xposed](https://github.com/opassoca/mixcapture-xposed): LSPosed module that mixes one app audio output into another app microphone input.
+- [termux-fdtoverlay](https://github.com/opassoca/termux-fdtoverlay): dtc fdtoverlay with bundled libfdt, buildable on Termux.
+- [termux-wifi-panel](https://github.com/opassoca/termux-wifi-panel): ncurses panel to list and connect to saved Wi-Fi networks (root).
+- [lmstudio-tailscale-forward](https://github.com/opassoca/lmstudio-tailscale-forward): TCP forwarder to an LM Studio server over Tailscale userspace SOCKS5.
+- [nim-key-rotation-proxy](https://github.com/opassoca/nim-key-rotation-proxy): NVIDIA NIM proxies that rotate API keys on rate limits.
+- [ps3-webman-tools](https://github.com/opassoca/ps3-webman-tools): background PKG download queue and read-only benchmark for webMAN MOD consoles.
+- [llm-trace-corpus-tools](https://github.com/opassoca/llm-trace-corpus-tools): analysis tools for Claude Code sessions and Claude.ai chat exports.
+- [claude-sync](https://github.com/opassoca/claude-sync) and [claude-chat-tools](https://github.com/opassoca/claude-chat-tools): claude.ai backup sync and helpers for the exports.
+- [bluemail-cleaner](https://github.com/opassoca/bluemail-cleaner): Gmail IMAP audit and cleanup scripts.
+- [baileys-pairing-bot](https://github.com/opassoca/baileys-pairing-bot): minimal WhatsApp bot with pairing-code login.
+- [apex-bootloop-guard](https://github.com/opassoca/apex-bootloop-guard): boot-health module for APEX-related bootloops on One UI.
 
 ## Forks with changes
 
