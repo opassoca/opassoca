@@ -28,6 +28,7 @@ Android systems tinkerer in Rio de Janeiro, Brazil. I work on root and boot tool
 
 - [gemini-android-client](https://github.com/opassoca/gemini-android-client): unofficial Kotlin/WebView Gemini client with your own API key and a native bridge for alarms, timers, calendar events and the camera.
 - [termux-smart-cache](https://github.com/opassoca/termux-smart-cache): clears npm, Gradle and Cargo caches at shell startup and restores them when a build needs them.
+- [rea-termux](https://github.com/opassoca/rea-termux): Termux-compatible fork of morluto/rea; admits Android/Termux as a Linux-compatible host for doctor, JADX and process ownership (upstream: [issue #3047](https://github.com/morluto/rea/issues/3047)).
 
 **LLM tooling**
 
