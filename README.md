@@ -13,52 +13,24 @@ Android systems tinkerer in Rio de Janeiro, Brazil. I work on root and boot tool
 - **Android boot and root:** KernelSU and Magisk modules, early-boot configuration, bootloop recovery.
 - **Reverse engineering:** jadx, apktool, Frida, Hermes bytecode, Xposed/LSPosed hooks.
 - **Kernel builds:** cross-compiling a vendor MediaTek (MT6771) kernel with LLVM, entirely from Termux.
-- **LLM developer tooling:** provider proxies, installers and an experimental WhatsApp CLI fork.
+- **Messaging tooling:** an experimental WhatsApp CLI fork.
 - **Console tooling:** PS3 save/trophy and predictive-text dictionary utilities.
 
 ## Selected projects
 
-**KernelSU modules**
+**Android boot and root**
 
 - [ksu-disable-zram-boot](https://github.com/opassoca/ksu-disable-zram-boot): disables ZRAM swap early in boot so the device runs on physical RAM only.
 - [ksu-per-app-sound-routing](https://github.com/opassoca/ksu-per-app-sound-routing): re-applies One UI's native per-app sound routing on every boot.
-- [ksu-hosts-blocklist](https://github.com/opassoca/ksu-hosts-blocklist): systemless hosts blocklist for junk-content and AI-related sites that keeps API gateways and AI apps reachable.
 
-**Android and Termux**
+**Reverse engineering and emulation**
 
-- [gemini-android-client](https://github.com/opassoca/gemini-android-client): unofficial Kotlin/WebView Gemini client with your own API key and a native bridge for alarms, timers, calendar events and the camera.
-- [termux-smart-cache](https://github.com/opassoca/termux-smart-cache): clears npm, Gradle and Cargo caches at shell startup and restores them when a build needs them.
-- [rea-termux](https://github.com/opassoca/rea-termux): Termux-compatible fork of morluto/rea; admits Android/Termux as a Linux-compatible host for doctor, JADX and process ownership (upstream: [issue #3047](https://github.com/morluto/rea/issues/3047)).
+- [aliucord-revived](https://github.com/opassoca/aliucord-revived): end-to-end encrypted (DAVE) voice calls for Aliucord, as plugins on the official core.
+- [bada-wave3-emulation](https://github.com/opassoca/bada-wave3-emulation): Unicorn-based ARM runner and notes for Samsung Bada 2.0 firmware (work in progress).
 
-**LLM tooling**
+**Console tooling**
 
-- [antigravity-provider-proxy](https://github.com/opassoca/antigravity-provider-proxy): local proxy that connects Antigravity CLI and Claude Code to alternative LLM providers (NVIDIA NIM, OpenRouter, DeepSeek, Mistral, Groq, Ollama).
-- [agy-termux-toolkit](https://github.com/opassoca/agy-termux-toolkit): documentation archive and design blueprints for the Antigravity CLI ecosystem on Termux.
-
-**PS3**
-
-- [pfdtool-static-multiarch](https://github.com/opassoca/pfdtool-static-multiarch): static musl builds (aarch64, armhf, x86_64) of pfdtool/sfopatcher for save and trophy editing.
-
-## More tools
-
-- [aistudio-chat-exporter](https://github.com/opassoca/aistudio-chat-exporter): userscript that exports Google AI Studio conversations to the Claude chat JSON format.
-- [bada-wave3-emulation](https://github.com/opassoca/bada-wave3-emulation): Unicorn-based ARM runner and reverse-engineering notes for Samsung Bada 2.0 (work in progress).
-- [emuhub](https://github.com/opassoca/emuhub): Gradle-free Android app shell for the Wave 3 emulation effort (ROM inspection only).
-- [mixcapture-xposed](https://github.com/opassoca/mixcapture-xposed): LSPosed module that mixes one app audio output into another app microphone input.
-- [termux-fdtoverlay](https://github.com/opassoca/termux-fdtoverlay): dtc fdtoverlay with bundled libfdt, buildable on Termux.
-- [termux-wifi-panel](https://github.com/opassoca/termux-wifi-panel): ncurses panel to list and connect to saved Wi-Fi networks (root).
-- [termux-tailscale-heal](https://github.com/opassoca/termux-tailscale-heal): Recovery script for tailscaled on Termux, with optional Funnel re-assert.
-- [node-eventloop-watchdog](https://github.com/opassoca/node-eventloop-watchdog): Preload module that logs Node.js event-loop stalls and GC activity.
-- [android-termux-field-notes](https://github.com/opassoca/android-termux-field-notes): Tested troubleshooting notes for Termux on rooted Android.
-- [lmstudio-tailscale-forward](https://github.com/opassoca/lmstudio-tailscale-forward): TCP forwarder to an LM Studio server over Tailscale userspace SOCKS5.
-- [nim-key-rotation-proxy](https://github.com/opassoca/nim-key-rotation-proxy): NVIDIA NIM proxies that rotate API keys on rate limits.
-- [ps3-webman-tools](https://github.com/opassoca/ps3-webman-tools): background PKG download queue and read-only benchmark for webMAN MOD consoles.
-- [llm-trace-corpus-tools](https://github.com/opassoca/llm-trace-corpus-tools): analysis tools for Claude Code sessions and Claude.ai chat exports.
-- [claude-sync](https://github.com/opassoca/claude-sync) and [claude-chat-tools](https://github.com/opassoca/claude-chat-tools): claude.ai backup sync and helpers for the exports.
-- [bluemail-cleaner](https://github.com/opassoca/bluemail-cleaner): Gmail IMAP audit and cleanup scripts.
-- [baileys-pairing-bot](https://github.com/opassoca/baileys-pairing-bot): minimal WhatsApp bot with pairing-code login.
-- [TorrentFlix](https://github.com/opassoca/TorrentFlix): Node.js torrent streaming web app with Gemini-powered search and recommendations.
-- [apex-bootloop-guard](https://github.com/opassoca/apex-bootloop-guard): boot-health module for APEX-related bootloops on One UI.
+- [pfdtool-static-multiarch](https://github.com/opassoca/pfdtool-static-multiarch): static musl builds (aarch64, armhf, x86_64) of pfdtool/sfopatcher for PS3 save and trophy editing.
 
 ## Forks with changes
 
