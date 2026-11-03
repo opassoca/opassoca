@@ -55,4 +55,6 @@ I use LLM coding assistants (Claude Code, Gemini CLI, Antigravity CLI) in my wor
 
 ## Contact
 
+Email: felipemrj21@gmail.com
+
 Telegram or Discord: **@opassoca**
