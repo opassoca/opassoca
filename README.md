@@ -6,6 +6,10 @@
   </picture>
 </p>
 
+**English** | [Português (Brasil)](README.pt-BR.md) | [Español](README.es.md) | [Русский](README.ru.md) | [简体中文](README.zh.md)
+
+---
+
 Android systems tinkerer in Rio de Janeiro, Brazil. I work on root and boot tooling, KernelSU modules, reverse engineering and Termux-based infrastructure. Most of it is developed and tested on-device, on a rooted Galaxy S10e.
 
 ## Focus
