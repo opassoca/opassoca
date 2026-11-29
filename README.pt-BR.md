@@ -34,6 +34,7 @@ Entusiasta de sistemas Android no Rio de Janeiro, Brasil. Trabalho com ferrament
 
 **Ferramentas para console**
 
+* [gta4-ps3-dlc-gxt-ptbr](https://github.com/opassoca/gta4-ps3-dlc-gxt-ptbr): adapta o texto GXT em português do Brasil dos episódios de GTA IV, do formato PC para o PS3, com instalação por FTP conferida.
 * [pfdtool-static-multiarch](https://github.com/opassoca/pfdtool-static-multiarch): builds estáticos musl (aarch64, armhf, x86_64) do pfdtool/sfopatcher para editar saves e troféus do PS3.
 
 ## Forks com Alterações

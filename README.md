@@ -34,6 +34,7 @@ Android systems tinkerer in Rio de Janeiro, Brazil. I work on root and boot tool
 
 **Console tooling**
 
+- [gta4-ps3-dlc-gxt-ptbr](https://github.com/opassoca/gta4-ps3-dlc-gxt-ptbr): adapts PC-format Brazilian Portuguese GXT text for the GTA IV episodes to the PS3, with a checked FTP install.
 - [pfdtool-static-multiarch](https://github.com/opassoca/pfdtool-static-multiarch): static musl builds (aarch64, armhf, x86_64) of pfdtool/sfopatcher for PS3 save and trophy editing.
 
 ## Forks with changes

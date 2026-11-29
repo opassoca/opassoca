@@ -34,6 +34,7 @@
 
 **Инструменты для консолей**
 
+* [gta4-ps3-dlc-gxt-ptbr](https://github.com/opassoca/gta4-ps3-dlc-gxt-ptbr): адаптирует текст GXT на бразильском португальском для эпизодов GTA IV из формата PC под PS3, с проверяемой установкой по FTP.
 * [pfdtool-static-multiarch](https://github.com/opassoca/pfdtool-static-multiarch): статические сборки musl (aarch64, armhf, x86_64) pfdtool/sfopatcher для редактирования сохранений и трофеев PS3.
 
 ## Форки с Изменениями

@@ -34,6 +34,7 @@ Aficionado a los sistemas Android en Río de Janeiro, Brasil. Trabajo con herram
 
 **Herramientas para consolas**
 
+* [gta4-ps3-dlc-gxt-ptbr](https://github.com/opassoca/gta4-ps3-dlc-gxt-ptbr): adapta el texto GXT en portugués de Brasil de los episodios de GTA IV, del formato PC al PS3, con instalación por FTP verificada.
 * [pfdtool-static-multiarch](https://github.com/opassoca/pfdtool-static-multiarch): compilaciones estáticas musl (aarch64, armhf, x86_64) de pfdtool/sfopatcher para editar partidas guardadas y trofeos de PS3.
 
 ## Forks con Cambios

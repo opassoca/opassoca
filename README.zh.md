@@ -34,6 +34,7 @@
 
 **游戏主机工具**
 
+* [gta4-ps3-dlc-gxt-ptbr](https://github.com/opassoca/gta4-ps3-dlc-gxt-ptbr)：将 GTA IV 资料片的 PC 格式巴西葡萄牙语 GXT 文本适配到 PS3，并通过带校验的 FTP 安装。
 * [pfdtool-static-multiarch](https://github.com/opassoca/pfdtool-static-multiarch)：pfdtool/sfopatcher 的静态 musl 构建（aarch64、armhf、x86_64），用于编辑 PS3 存档和奖杯。
 
 ## 带修改的分支
